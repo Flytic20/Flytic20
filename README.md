@@ -1,5 +1,7 @@
 # Flytic Games
 
+Indie game studio of **Firdavs Rakhmatov** (Фирдавс Рахматов).
+
 Indie game developer. I make games you can play for free, right in your browser or on Windows.
 
 🌐 **[flyticgames.com](https://flyticgames.com)**
@@ -17,4 +19,4 @@ Indie game developer. I make games you can play for free, right in your browser 
 
 The games are free to play. Source code and game files are private.
 
-© Flytic Games. All rights reserved.
+© Flytic Games · Made by Firdavs Rakhmatov. All rights reserved.
